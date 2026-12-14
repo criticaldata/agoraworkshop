@@ -1,0 +1,3302 @@
+[
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A1",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A2",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "A3",
+    "condition": "A",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B1",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B2",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P2",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "B3",
+    "condition": "B",
+    "slot": "P3",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C1",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C2",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "C3",
+    "condition": "C",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D1",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D2",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T0",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 1,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 2,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 3,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 4,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 5,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Public",
+    "round": 6,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "T6",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Draft",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 1",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Review 2",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "Report",
+    "round": null,
+    "report_role": "Revision",
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P1",
+    "model": "Gemma",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P2",
+    "model": "Gemini",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  },
+  {
+    "workshop": "D3",
+    "condition": "D",
+    "slot": "P3",
+    "model": "Qwen",
+    "stage": "TR",
+    "round": null,
+    "report_role": null,
+    "evidence_class": "DESIGN_DERIVED"
+  }
+]

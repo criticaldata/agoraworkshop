@@ -1,0 +1,67 @@
+{
+  "combined": {
+    "invocation_overlap": 0,
+    "invocations": 1332,
+    "providers": {
+      "mock": 680,
+      "nvidia_vllm": 542,
+      "scripted": 110
+    },
+    "run_overlap": 0,
+    "unique_runs": 55
+  },
+  "source_checks": {
+    "identifier_ledgers_admitted": 0,
+    "payload_files_admitted": 0,
+    "stage_i_files": 968,
+    "stage_ii_files": 22,
+    "verified_source_files": 990
+  },
+  "stage_i": {
+    "ciphertexts": 20,
+    "ciphertexts_with_historical_hash": 14,
+    "duplicate_export_appearances": 2,
+    "duplicate_invocation_appearances": 36,
+    "historical_digest_matches": 846,
+    "indexed_files": 968,
+    "invocations": 832,
+    "nvidia_context_checked": 1012,
+    "nvidia_context_unique_runs": 8,
+    "providers": {
+      "mock": 680,
+      "nvidia_vllm": 142,
+      "scripted": 10
+    },
+    "source_files": 900,
+    "source_origin": {
+      "LOCAL_WINDOWS": 601,
+      "NVIDIA_STORAGE": 299
+    },
+    "sqlite_sources": 5,
+    "unique_runs": 35,
+    "verification_manifests": 37
+  },
+  "stage_ii": {
+    "artifact_matches": 16,
+    "commits": [
+      "06ae062b9facd4ebbbed7d912082a85e1ae3b5b5"
+    ],
+    "config_matches": 20,
+    "context_checked": 4916,
+    "historical_summary_success": 500,
+    "indexed_files": 22,
+    "invocations": 500,
+    "outcomes": {
+      "explicit_abstention": 8,
+      "success": 492
+    },
+    "providers": {
+      "nvidia_vllm": 400,
+      "scripted": 100
+    },
+    "unique_runs": 20,
+    "usage_ids": 700,
+    "usage_ids_linked": 400,
+    "usage_unmatched": 300
+  }
+}

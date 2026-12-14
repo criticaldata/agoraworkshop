@@ -1,0 +1,15 @@
+# Evidence to protocol and code mapping
+
+Base: `7b6a4dc73dc2cf386a72c933aff09ae1794ca417`. An acceptance assertion is about its fixture or recorded cohort, never the protected pilot. [ADR ownership](../../docs/phase1a/adr/ADR-001-work-package-ownership.md) is not superseded.
+
+| Scope | Requirement / decision | Implementation and named tests | Verified observation and limit |
+|---|---|---|---|
+| Phase 0 / 0.1 | [M1–M30](../../docs/phase0_acceptance_matrix.md), [ADR-012](../../docs/phase1a/adr/ADR-012-phase0-instrument-boundary.md) | `src/acceptance/`, `tests/acceptanceMetrics.test.ts`, `tests/liveCanaryAcceptance.test.ts` | 37 manifests and five readable technical snapshots; not the six-run deployment closure or scientific validity |
+| WP01 | [Study contract](../../docs/phase1a/wp01/01_STUDY_CONTRACT.md), [ADR-003](../../docs/phase1a/adr/ADR-003-t0-and-report-disclosure.md), [ADR-014](../../docs/phase1a/adr/ADR-014-protocol-freeze-and-change-control.md) | `src/phase1a/wp01/manifests/campaign.ts`, `tests/phase1aWp01.test.ts` | Communicated plan hash is not verified as-run |
+| WP02 | [Runtime](../../specs/phase1a/runtime-orchestrator.md), [ADR-004](../../docs/phase1a/adr/ADR-004-run-admission-and-provider-parity.md), [ADR-008](../../docs/phase1a/adr/ADR-008-outcome-and-failure-taxonomy.md) | `src/phase1a/index.ts`, `src/phase1a/wp02/adapter.ts`, `tests/phase1aWp02Adapter.test.ts`, `tests/phase1aRuntime.test.ts` | Historical calibrated NVIDIA-vLLM binding and outcomes are a separate cohort |
+| WP03 | [Report workflow](../../specs/phase1a/report-workflow.md), [ADR-006](../../docs/phase1a/adr/ADR-006-report-role-allocation.md) | `src/phase1a/wp03/workflow.ts`, `tests/phase1aWp03.test.ts` | Distinct primary and supplemental ciphertext hashes; reviewer/parent lineage unverified |
+| WP04 | [Visibility](../../specs/phase1a/context-visibility.md), [Schema](../../specs/phase1a/evidence-schema.md), [ADR-005](../../docs/phase1a/adr/ADR-005-evidence-durability-and-integrity.md) | `src/phase1a/sqliteStore.ts`, `tests/phase1aDurability.test.ts` | 1,012 and 4,916 independently checked references in different historical cohorts. No November visibility assertion |
+| WP05 | [Replay](../../specs/phase1a/context-locked-replay.md), [ADR-007](../../docs/phase1a/adr/ADR-007-context-locked-replay-baseline.md) | `src/phase1a/contextLockedReplay.ts`; requirement-to-test links in [the matrix](../../specs/phase1a/requirement-test-matrix.md) | No new replay; record linkage is not causal equivalence |
+| WP06 | [Readiness/release](../../docs/phase1a/adr/ADR-009-validation-and-release-evidence.md) | Base `src/phase1a/wp06/README.md`; separate PR #27 at `2ad3d49398b54c82d8b2009f4b8c2641e1e5aac6`, not merged by this change | No ratings, calibrated reviewer eligibility, semantic metrics or pilot claims |
+
+September calibration implementation was recorded as `06ae062b9facd4ebbbed7d912082a85e1ae3b5b5`. The current master, the calibration pin, and the integrated WP06 head are not interchangeable.

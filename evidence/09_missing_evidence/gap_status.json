@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "G01",
+      "status": "BLOCKED_BY_CUSTODIAN_ACCESS"
+    },
+    {
+      "id": "G02",
+      "status": "BLOCKED_BY_CUSTODIAN_ACCESS"
+    },
+    {
+      "id": "G03",
+      "status": "BLOCKED_BY_CUSTODIAN_ACCESS"
+    },
+    {
+      "id": "G04",
+      "status": "EXTERNAL_SOURCE_REQUIRED"
+    },
+    {
+      "id": "G05",
+      "status": "BLOCKED_BY_CUSTODIAN_ACCESS"
+    },
+    {
+      "id": "G06",
+      "status": "NOT_FOUND"
+    },
+    {
+      "id": "G07",
+      "status": "EXTERNAL_SOURCE_REQUIRED"
+    },
+    {
+      "id": "G08",
+      "status": "RESOLVED_FOR_EXPORTED_ATTEMPT_LEDGER_ONLY"
+    },
+    {
+      "id": "G09",
+      "status": "INCOMPLETE"
+    },
+    {
+      "id": "G10",
+      "status": "EXTERNAL_SOURCE_REQUIRED"
+    },
+    {
+      "id": "G11",
+      "status": "PARTIAL"
+    }
+  ]
+}

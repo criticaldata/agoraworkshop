@@ -1,0 +1,3 @@
+# Stage III: pending authorized restoration
+
+The approved existing custodian must restore each ciphertext separately, without transferring the identity. Before any scientific claim, verify original archive members, SQLite schema/integrity, exact executed plan and approval, model/provider identities, per-workshop boundaries, interrupted D2 lineage, and the distinct amendment parent links. Review independent portable custody separately. Do not modify the frozen codebook, release material to annotators, or perform new scientific runs. [The gap register](../../09_missing_evidence/G01_G11_RESOLUTION_MATRIX.md) records scope and ownership.

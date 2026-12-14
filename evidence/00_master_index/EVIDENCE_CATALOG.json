@@ -1,0 +1,180 @@
+{
+  "entries": [
+    {
+      "access_class": "B",
+      "id": "EV-001",
+      "kind": "DERIVED",
+      "path": "00_master_index/ARTIFACT_PROVENANCE.csv",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-002",
+      "kind": "DERIVED",
+      "path": "00_master_index/EVIDENCE_ACCESS_POLICY.md",
+      "phase": "GOVERNANCE"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-003",
+      "kind": "DERIVED",
+      "path": "00_master_index/EVIDENCE_CATALOG.json",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-004",
+      "kind": "DERIVED",
+      "path": "00_master_index/EVIDENCE_CLASSIFICATION.csv",
+      "phase": "GOVERNANCE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-005",
+      "kind": "DERIVED",
+      "path": "00_master_index/EVIDENCE_TO_PROTOCOL_MAPPING.md",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-006",
+      "kind": "DERIVED",
+      "path": "00_master_index/MASTER_EVIDENCE_INDEX.md",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-007",
+      "kind": "DERIVED",
+      "path": "01_phase0/README.md",
+      "phase": "PHASE0"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-008",
+      "kind": "DERIVED",
+      "path": "02_phase0_1/README.md",
+      "phase": "PHASE0_1"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-009",
+      "kind": "DERIVED",
+      "path": "03_september_calibration/README.md",
+      "phase": "SEPTEMBER_CALIBRATION"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-010",
+      "kind": "DERIVED",
+      "path": "03_september_calibration/historical_counts.json",
+      "phase": "CROSS_COHORT_TECHNICAL"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-011",
+      "kind": "DERIVED",
+      "path": "04_phase1a/README.md",
+      "phase": "PHASE1A"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-012",
+      "kind": "DERIVED",
+      "path": "04_phase1a/protected_archive_references.json",
+      "phase": "PHASE1A"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-013",
+      "kind": "DERIVED",
+      "path": "05_nvidia_infrastructure/README.md",
+      "phase": "INFRASTRUCTURE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-014",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_i/README.md",
+      "phase": "RECOVERY_I"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-015",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_ii/README.md",
+      "phase": "RECOVERY_II"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-016",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/README.md",
+      "phase": "RECOVERY_III_PENDING"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-017",
+      "kind": "DERIVED",
+      "path": "07_integrity_verification/README.md",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-018",
+      "kind": "DERIVED",
+      "path": "07_integrity_verification/VERIFICATION_REPORT.md",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-019",
+      "kind": "DERIVED",
+      "path": "07_integrity_verification/verify.mjs",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-020",
+      "kind": "DERIVED",
+      "path": "07_integrity_verification/verify.test.mjs",
+      "phase": "ARCHIVE"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-021",
+      "kind": "DERIVED",
+      "path": "08_chain_of_custody/CUSTODY_REGISTER.md",
+      "phase": "CUSTODY"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-022",
+      "kind": "DERIVED",
+      "path": "09_missing_evidence/G01_G11_RESOLUTION_MATRIX.md",
+      "phase": "OPEN_GAPS"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-023",
+      "kind": "DERIVED",
+      "path": "09_missing_evidence/MISSING_EVIDENCE_REGISTER.md",
+      "phase": "OPEN_GAPS"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-024",
+      "kind": "DERIVED",
+      "path": "09_missing_evidence/gap_status.json",
+      "phase": "OPEN_GAPS"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-025",
+      "kind": "DERIVED",
+      "path": "README.md",
+      "phase": "ARCHIVE"
+    }
+  ],
+  "schema": "agora-evidence-catalog-v1"
+}

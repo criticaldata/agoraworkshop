@@ -1,0 +1,24 @@
+{
+  "status": "BLOCKED_BY_CUSTODIAN_ACCESS",
+  "reference_plan_sha256": "b0f5228a81fdba27fdccbb869a55428c7788bede8df0a2b5f8a2dc14719e0125",
+  "executed_plan_sha256": null,
+  "approval": null,
+  "observed_counts": null,
+  "archives": [
+    {
+      "id": "PHASE1A_PRIMARY",
+      "logical_filename": "agora-20261115T004814023117Z.tar.gz.age",
+      "ciphertext_sha256": "a629cf3ff98ec1fa99034a0e72ab43cde00e818241285c8360cfc01e2e437b37",
+      "plaintext_verified": false,
+      "reported_bundles": 12,
+      "reported_calls": 330
+    },
+    {
+      "id": "REPORT_AMENDMENT",
+      "logical_filename": "agora-20261115T020611152055Z.tar.gz.age",
+      "ciphertext_sha256": "321bcc2d4225eb3f14e76c96bc227daf71d3d797662b114180b81b5fa583afea",
+      "plaintext_verified": false,
+      "reported_request_response_pairs": 24
+    }
+  ]
+}

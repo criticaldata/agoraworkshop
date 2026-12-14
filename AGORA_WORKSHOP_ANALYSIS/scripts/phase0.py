@@ -51,6 +51,7 @@ def recompute(path):
                 transitions_completed=count("state_transition_completed"),
                 context_references=seen, context_unresolved=missing, unauthorized_resolvable_references=leaks,
                 infra_failures=sum(c["outcome"]=="infra_failure" for c in calls), retries_scheduled=count("retry_scheduled"),
+                infra_failed_opportunities=len(failed_calls),
                 recovered_opportunities=sum(o["resolution"]=="success" and o["opportunity_id"] in failed_calls for o in opps),
                 retry_exhausted=count("retry_exhausted"), manifest_entries=len(manifest["files"]),
                 manifest_mismatch_count=len(broken))

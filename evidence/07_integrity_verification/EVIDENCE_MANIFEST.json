@@ -327,7 +327,7 @@
     {
       "access_class": "A",
       "acquisition_date": "2026-12-13",
-      "bytes": 1512,
+      "bytes": 4597,
       "custodian_role": "AGORA research evidence custodian",
       "id": "EV-018",
       "kind": "DERIVED",
@@ -336,7 +336,7 @@
       "path": "07_integrity_verification/VERIFICATION_REPORT.md",
       "phase": "ARCHIVE",
       "recovered_sha256": null,
-      "sha256": "715dc581b95c8f72f939d214dae5557724bfd7f9c95b10b3980fd9ef6c58656a",
+      "sha256": "bed120770708043d250e4c121c99debee6090d1975d3fc24bba0bb6160dd823e",
       "source_id": "Stage I/II matched sources; this integration's approved projections",
       "source_stage": "I+II",
       "transformation": "Derived technical prose or offline tooling; sanitize all private source attributes",

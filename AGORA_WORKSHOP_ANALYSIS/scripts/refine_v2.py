@@ -84,7 +84,7 @@ def fault_plot(d):
 def validation_v2(d):
     f=sheet("Validation across implementation boundaries","Offline checks only. This experiment does not identify the implementation used in scientific collection.",120)
     a=f.add_axes([.13,.22,.33,.60]); b=f.add_axes([.57,.24,.38,.56])
-    panel(a,"A","Malformed T0 blocked")
+    panel(a,"A","Invalid T0 inputs blocked")
     for i,k in enumerate(["master","integrated_wp06"]):
         row=d["cross_version"][k]
         a.plot([0,row["invalid_count"]],[i,i],color="#d4e0e7",lw=3)

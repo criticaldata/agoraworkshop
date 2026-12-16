@@ -161,11 +161,14 @@ def render(data, case_data, out):
               "Zero means no match under these patterns, not absence of disagreement or withdrawal. Repeated phrases can occur in one turn.", 5)
     ax = f.add_axes([.16,.20,.73,.57])
     matrix = [[tally[(w,k)] for k in keys] for w in ws]
-    image = ax.imshow(matrix,cmap="Blues",aspect="auto",vmin=0)
-    ax.set(xticks=range(5),xticklabels=["Agreement","Qualification","Objection","Withdrawal","Participant\nreference"],yticks=range(12),yticklabels=ws)
+    image = ax.pcolormesh(matrix, cmap="Blues", vmin=0, rasterized=False, shading="flat")
+    ax.set_aspect("auto")
+    ax.invert_yaxis()
+    ax.set(xticks=[i+.5 for i in range(5)],xticklabels=["Agreement","Qualification","Objection","Withdrawal","Participant\nreference"],
+           yticks=[i+.5 for i in range(12)],yticklabels=ws)
     for i,row in enumerate(matrix):
         for j,val in enumerate(row):
-            ax.text(j,i,str(val),ha="center",va="center",fontsize=8,color="white" if val > .6*image.norm.vmax else INK)
+            ax.text(j+.5,i+.5,str(val),ha="center",va="center",fontsize=8,color="white" if val > .6*image.norm.vmax else INK)
     export(f,out,"P3-F02")
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@
 | Phase 0.1 | [NVIDIA checks](../02_phase0_1/README.md) | August archived validation, not the retained pilot |
 | September | [Historical calibration](../03_september_calibration/README.md) | Structured technical measurement, not a November cohort |
 | Phase 1A | [Protected archive references](../04_phase1a/protected_archive_references.json) | Ciphertext only; scientific provenance blocked |
+| Phase 1A qualitative handoff | [Aggregate integrity receipt](../04_phase1a/QUALITATIVE_CORPUS_INTEGRITY_RECEIPT.md) | Restricted export checked internally; original execution provenance remains pending |
 | Infrastructure | [Configuration and runtime boundaries](../05_nvidia_infrastructure/README.md) | Recorded deployments versus evidence of use |
 | Recovery | [Stage I](../06_recovery/stage_i/README.md), [Stage II](../06_recovery/stage_ii/README.md), [Stage III](../06_recovery/stage_iii/README.md) | Physical preservation, technical reconciliation, pending restoration |
 

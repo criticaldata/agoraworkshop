@@ -1,5 +1,7 @@
 # AGORA Workshop scientific analysis
 
+**Primary corpus V4:** The [offline verification interface](V4_PRIMARY_CORPUS.md) is public; the corpus, analytical datasets, case excerpts and empirical figures produced by it are restricted and not part of this repository.
+
 **November 15 source-grounded V3:** [secondary-evidence boundary](09_PUBLICATION_INTEGRATION/V3_SECONDARY_EVIDENCE_BOUNDARY.md). The public branch contains the offline renderer and provenance checks; the source briefing, curated inputs, results and qualitative figure assets stay in the restricted local delivery. P1-F06 and P2-F05 are not estimated.
 
 **V3 technical increment:** [revised P1-F04 and P1-F05 with captions and results](09_PUBLICATION_INTEGRATION/PAPER_01_V3_TECHNICAL.md). Regenerate with `python -B AGORA_WORKSHOP_ANALYSIS/scripts/refine_v3_technical.py --out OUTPUT --figure P1-F04` (or `P1-F05`). The source-grounded qualitative upgrade is not included in this increment.

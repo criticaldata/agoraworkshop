@@ -1,0 +1,5 @@
+# V3 source-grounded edition
+
+The November 15 HTML findings, presentation PDF and speaker notes describe the same research briefing, not independent replications. File integrity, agreement across briefing formats and matching words in a briefing do not establish provenance in the primary corpus. The restricted edition distinguishes reported excerpts, reported case summaries, report-stage interpretations and new exploratory synthesis. Unknown round, speaker slot, exact evidence-ID-to-turn links and execution linkage are null, not guessed.
+
+The publication-safe analysis adds a validator that checks the complete appendix roster, reported excerpt/reference presence, stage boundaries and explicit secondary-source status. No case mappings, document excerpts, attributed models or restricted figures are included in this repository. P1-F06 and P2-F05 remain unrendered. Public P1-F04/P1-F05 use only original mock-export aggregates and synthetic t0 checks and are unchanged from the technical increment.

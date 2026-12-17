@@ -1,0 +1,10 @@
+claim_id,paper,claim,evidence_class,figure_or_data,scope
+C01,1,Reported run durations and channel counts differ by tested setting,REPORTED_AGGREGATE,P1-F02,Two named runs per setting; no causal contrast
+C02,1,No unauthorized references in the named prior baseline audit,REPORTED_AGGREGATE,P1-F02,0/437 references nested within 31 invocations
+C03,1,Local mock exports show auditable context and retry outcomes,RECOMPUTED_FROM_PRIMARY_DATA,01_MVP_PHASE_0/results/local_mock_recomputation.json,Different runs from six-run summary
+C04,1,C/D public exposure is balanced at 36 scheduled slots per model,DESIGN_DERIVED,P1-F03,Illustrative design only
+C05,1,Invalid baseline handling differs by implementation pin,SYNTHETIC_VALIDATION,P1-F04,0/16 versus 16/16 blocked; no pilot attribution
+C06,1,The reported ceiling margins differ between original and supplemental reports,REPORTED_AGGREGATE,P1-F06 restricted local,No raw cap or stop records; not a causal or fidelity result
+C07,1,Retained operational differences are not yet estimable,NOT_ASSESSABLE,P1-F05 withheld,Missing verified C/D ledger and model bindings
+C08,2,Selected synopses motivate contrasting readings of agency governance and harms,EXPLORATORY_AI_ASSISTED,P2-F01 to F04 restricted local,No source passages or validated coding
+C09,2,Model-specific discourse profiles and thematic prevalence are not established,NOT_ASSESSABLE,P2-F05 withheld,Missing source transcripts selection register and independent validation

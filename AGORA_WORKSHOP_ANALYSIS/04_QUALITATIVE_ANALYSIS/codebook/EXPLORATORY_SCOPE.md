@@ -1,0 +1,3 @@
+# Candidate discourse layer (not a replacement codebook)
+
+Use exact public spans and permit multiple codes per assessable contribution. Candidate functions: proposal, question, counterargument, risk, qualification, alternative, integration, uncertainty, conditional support, reframing, withdrawal, affected populations and agency. Record explicit linkage to preceding artifact/round only when supported; lexical similarity does not establish uptake. A documented synopsis can motivate a reading but cannot be used to code all turns. In particular inspect negative cases and alternative readings before attributing a model-specific tendency. Preserve original coder records and the frozen WP06 codebook outside this analytical layer.

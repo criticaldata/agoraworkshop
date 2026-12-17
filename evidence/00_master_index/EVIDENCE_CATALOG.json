@@ -181,6 +181,13 @@
       "kind": "DERIVED",
       "path": "04_phase1a/QUALITATIVE_CORPUS_INTEGRITY_RECEIPT.md",
       "phase": "PHASE1A"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-027",
+      "kind": "DERIVED",
+      "path": "04_phase1a/EXPERIMENTAL_EXPORT_INTEGRITY_RECEIPT.md",
+      "phase": "PHASE1A"
     }
   ],
   "schema": "agora-evidence-catalog-v1"

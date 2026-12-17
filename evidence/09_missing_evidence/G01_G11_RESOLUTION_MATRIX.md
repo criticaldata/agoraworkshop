@@ -13,3 +13,7 @@
 | G09 | INCOMPLETE | Archive custodian: independent original digest references for six early ciphertexts |
 | G10 | EXTERNAL_SOURCE_REQUIRED | Authorized recipient and storage custodian: portable independent restoration |
 | G11 | PARTIAL | Deployment operator: historic service logs, weight and engine bindings, long-context probes |
+
+## Restricted export follow-up — 2026-12-17
+
+The [experimental export integrity receipt](../04_phase1a/EXPERIMENTAL_EXPORT_INTEGRITY_RECEIPT.md) records additional partial evidence for G01 (retained invocation export) and G04/G11 (recorded provider/model binding consistency). The source SQLite, actual provider payloads and deployment evidence remain outstanding. No status code is changed; the existing independent source-restoration requirements remain applicable.

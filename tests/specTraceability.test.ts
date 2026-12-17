@@ -14,9 +14,9 @@ function normativeRequirementIds(): string[] {
     .sort();
 }
 
-function matrixRows() {
-  return readFileSync(matrixPath, 'utf8')
-    .split('\n')
+function matrixRows(markdown = readFileSync(matrixPath, 'utf8')) {
+  return markdown
+    .split(/\r?\n/)
     .map((line) => {
       const match = line.match(/^\| `((?:CTX|EXP|ORCH|VIS|RPT|EVD|DRY|RPL|TST)-\d{2})` \| `([^`]+)`(?: plus [^|]+)? \| ([^|]+) \| (GREEN|PARTIAL|RED|BLOCKED) \|$/);
       return match
@@ -34,6 +34,14 @@ function behavioralTestSource(): string {
 }
 
 describe('Phase 1A specification traceability', () => {
+  it('parses the same complete matrix with LF and CRLF line endings', () => {
+    const lf = readFileSync(matrixPath, 'utf8').replace(/\r\n/g, '\n');
+    const lfRows = matrixRows(lf);
+
+    expect(lfRows).toHaveLength(80);
+    expect(matrixRows(lf.replace(/\n/g, '\r\n'))).toEqual(lfRows);
+  });
+
   it('accounts for every normative requirement exactly once', () => {
     const expected = normativeRequirementIds();
     const actual = matrixRows().map((row) => row.id).sort();

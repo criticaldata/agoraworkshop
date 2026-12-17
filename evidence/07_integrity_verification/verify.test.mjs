@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {cpSync,mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
+import {cpSync,mkdirSync,mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {fileURLToPath} from 'node:url';
-import {verify,MANIFEST,SUMS} from './verify.mjs';
+import {verify,verifyIndexes,MANIFEST,SUMS} from './verify.mjs';
 const src=fileURLToPath(new URL('..',import.meta.url));
 const digest=b=>createHash('sha256').update(b).digest('hex');
 const get=(d,p)=>JSON.parse(readFileSync(join(d,p)));
@@ -74,4 +74,66 @@ test('rejects false gap closure',t=>{
 test('rejects duplicate-count claims',t=>{
   const d=fixture(t);update(d,'03_september_calibration/historical_counts.json',x=>x.combined.invocation_overlap=1);
   assert.throws(()=>verify(d),/Invocation overlap/);
+});
+
+function indexFixture(t){
+  const dir=mkdtempSync(join(tmpdir(),'agora-evidence-index-'));
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const index=join(dir,'00_master_index');mkdirSync(index);
+  const fields=['id','path','access_class','kind'];
+  const provenance=[...fields,'source_stage','source_id','acquisition_date','original_recorded_sha256',
+    'recovered_sha256','transformation','phase','work_package','verification_status','custodian_role','limitation'];
+  const rows=[1,2].map(n=>({id:'EV-00'+n,path:'synthetic/item'+n+'.md',access_class:'B',kind:'DERIVED',
+    source_stage:'SYNTHETIC',source_id:'Fixture, "sample"',acquisition_date:'2026-01-01',
+    original_recorded_sha256:null,recovered_sha256:null,transformation:'Fixture only',phase:'TEST',
+    work_package:'WP04, WP06',verification_status:'TEST_FIXTURE',custodian_role:'Test only',limitation:'No source data'}));
+  const catalogs=rows.map(({id,path,access_class,kind,phase})=>({id,path,access_class,kind,phase}));
+  const csv=(columns,entries)=>columns.join(',')+'\n'+entries.map(row=>columns.map(key=>{
+    const value=row[key]??'';
+    return /[",\n]/.test(value)?'"'+value.replaceAll('"','""')+'"':value;
+  }).join(',')).join('\n')+'\n';
+  const save=(name,content)=>writeFileSync(join(index,name),content);
+  const catalog=items=>save('EVIDENCE_CATALOG.json',body({schema:'agora-evidence-catalog-v1',entries:items}));
+  const classRows=rows.map(row=>({...row,admitted:'True'}));
+  const classes=items=>save('EVIDENCE_CLASSIFICATION.csv',csv([...fields,'admitted'],items));
+  const provenanceRows=rows.map(row=>({...row,repository_digest_ref:'EVIDENCE_MANIFEST.json:'+row.id}));
+  const sources=items=>save('ARTIFACT_PROVENANCE.csv',csv([...provenance,'repository_digest_ref'],items));
+  catalog(catalogs);classes(classRows);sources(provenanceRows);
+  return {dir,index,rows,catalog,catalogs,classes,classRows,sources,provenanceRows};
+}
+
+test('reconciles synthetic indexes, including quoted provenance fields',t=>{
+  const f=indexFixture(t);assert.doesNotThrow(()=>verifyIndexes(f.dir,f.rows));
+});
+test('rejects a repeated catalogue path and conflicting catalogue kind',t=>{
+  const f=indexFixture(t);
+  f.catalog([{...f.catalogs[0],kind:'ORIGINAL'},f.catalogs[1]]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/catalogue reference or metadata mismatch/);
+  // The duplicate is seen on the second row after the first valid row.
+  f.catalog([f.catalogs[0],{...f.catalogs[1],path:f.catalogs[0].path}]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/Duplicate catalogue ID\/path/);
+});
+test('rejects inconsistent access and admission in the classification index',t=>{
+  const f=indexFixture(t);
+  f.classes([{...f.classRows[0],access_class:'A'},f.classRows[1]]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/classification reference or metadata mismatch/);
+  f.classes([{...f.classRows[0],admitted:'False'},f.classRows[1]]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/classification reference or metadata mismatch/);
+});
+test('rejects omitted and conflicting provenance entries',t=>{
+  const f=indexFixture(t);
+  f.sources(f.provenanceRows.slice(0,1));
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/Invalid provenance row count/);
+  f.sources([{...f.provenanceRows[0],limitation:''},f.provenanceRows[1]]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/provenance reference or metadata mismatch/);
+});
+test('rejects a provenance cross-reference to the wrong manifest record',t=>{
+  const f=indexFixture(t);
+  f.sources([{...f.provenanceRows[0],repository_digest_ref:f.provenanceRows[1].repository_digest_ref},f.provenanceRows[1]]);
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/provenance reference or metadata mismatch/);
+});
+test('rejects malformed CSV rather than accepting a shifted record',t=>{
+  const f=indexFixture(t);
+  writeFileSync(join(f.index,'ARTIFACT_PROVENANCE.csv'),'broken,"quoted"tail\n');
+  assert.throws(()=>verifyIndexes(f.dir,f.rows),/Malformed CSV quoting/);
 });

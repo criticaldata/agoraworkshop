@@ -36,6 +36,63 @@ function read(root,p) {
 }
 const json=(root,p)=>JSON.parse(read(root,p));
 const eq=(a,b,msg)=>must(a===b,msg);
+const admissionKeys=['id','path','access_class','kind'];
+const provenanceKeys=[...admissionKeys,'source_stage','source_id','acquisition_date',
+  'original_recorded_sha256','recovered_sha256','transformation','phase','work_package',
+  'verification_status','custodian_role','limitation'];
+
+// The registers use canonical LF CSV with standard doubled quotes in quoted fields.
+// Reject invalid quoting instead of silently dropping or shifting provenance fields.
+function csv(root,path,columns) {
+  const input=read(root,path).toString();
+  must(input.endsWith('\n')&&!input.includes('\r'),'Noncanonical CSV: '+path);
+  const rows=[];
+  let row=[], field='', state='start';
+  for(let i=0;i<input.length;i++){
+    const ch=input[i];
+    if(state==='quoted'){
+      if(ch!=='"')field+=ch;
+      else if(input[i+1]==='"'){field+='"';i++;}
+      else state='closed';
+    } else if(ch===','||ch==='\n'){
+      row.push(field);field='';state='start';
+      if(ch==='\n'){rows.push(row);row=[];}
+    } else if(ch==='"'&&state==='start')state='quoted';
+    else {
+      must(ch!=='"'&&state!=='closed','Malformed CSV quoting: '+path);
+      field+=ch;state='unquoted';
+    }
+  }
+  must(state==='start'&&row.length===0,'Unterminated CSV field: '+path);
+  eq(JSON.stringify(rows.shift()),JSON.stringify(columns),'Unexpected CSV header: '+path);
+  return rows.map(values=>{
+    eq(values.length,columns.length,'Unexpected CSV field count: '+path);
+    return Object.fromEntries(columns.map((key,i)=>[key,values[i]]));
+  });
+}
+
+export function verifyIndexes(root,records) {
+  const byId=new Map(records.map(r=>[r.id,r]));
+  function reconcile(rows,label,keys,guard=()=>true,csvValues=false) {
+    must(Array.isArray(rows)&&rows.length===records.length,'Invalid '+label+' row count');
+    const ids=new Set(), paths=new Set();
+    for(const row of rows){
+      must(row&&typeof row==='object'&&!ids.has(row.id)&&!paths.has(row.path),'Duplicate '+label+' ID/path');
+      const record=byId.get(row.id);
+      must(record&&guard(row)&&keys.every(key=>row[key]===(csvValues?record[key]??'':record[key])),
+        label+' reference or metadata mismatch');
+      ids.add(row.id);paths.add(row.path);
+    }
+  }
+  const cat=json(root,'00_master_index/EVIDENCE_CATALOG.json');
+  eq(cat.schema,'agora-evidence-catalog-v1','Invalid catalogue schema');
+  reconcile(cat.entries,'catalogue',[...admissionKeys,'phase']);
+  reconcile(csv(root,'00_master_index/EVIDENCE_CLASSIFICATION.csv',[...admissionKeys,'admitted']),
+    'classification',admissionKeys,row=>row.admitted==='True',true);
+  reconcile(csv(root,'00_master_index/ARTIFACT_PROVENANCE.csv',[...provenanceKeys,'repository_digest_ref']),
+    'provenance',provenanceKeys,row=>row.repository_digest_ref==='EVIDENCE_MANIFEST.json:'+row.id,true);
+}
+
 export function verify(root) {
   root=resolve(root);const files=list(root);
   const m=json(root,MANIFEST);
@@ -58,13 +115,7 @@ export function verify(root) {
   for(const p of requiredPath)must(paths.has(p),'Required evidence missing: '+p);
   const rows=[...m.files.map(x=>[x.path,x.sha256]),[MANIFEST,sha(read(root,MANIFEST))]].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
   eq(read(root,SUMS).toString(),rows.map(([p,h])=>h+'  '+p+'\n').join(''),'Checksum register mismatch');
-  const cat=json(root,'00_master_index/EVIDENCE_CATALOG.json');
-  must(Array.isArray(cat.entries)&&cat.entries.length===m.files.length,'Invalid catalogue');
-  const catalogIds=new Set();
-  for(const x of cat.entries) {
-    must(!catalogIds.has(x.id)&&m.files.some(r=>r.id===x.id&&r.path===x.path&&r.access_class===x.access_class),'Catalogue reference or class mismatch');
-    catalogIds.add(x.id);
-  }
+  verifyIndexes(root,m.files);
   const counts=json(root,'03_september_calibration/historical_counts.json'), a=counts.stage_i,b=counts.stage_ii,c=counts.combined;
   for(const obj of [a,b,c]) {
     eq(Object.values(obj.providers).reduce((t,n)=>t+n,0),obj.invocations,'Provider totals mismatch');

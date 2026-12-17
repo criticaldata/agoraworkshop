@@ -1,0 +1,2 @@
+# Preserve the canonical checkout bytes of the repository-admitted evidence.
+/evidence/** text eol=lf

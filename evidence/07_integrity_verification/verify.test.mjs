@@ -1,4 +1,6 @@
 import test from 'node:test';
+import {spawnSync} from 'node:child_process';
+import {symlinkSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {cpSync,mkdirSync,mkdtempSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -30,6 +32,26 @@ test('admitted catalogue verifies',()=>{
   const r=verify(src);
   assert.equal(r.invocations,1332);
   assert.equal(r.runCount,55);
+});
+test('CLI through a directory alias verifies and fails closed on altered bytes',t=>{
+  const d=fixture(t);
+  const alias=join(d,'..','via-alias');
+  symlinkSync(d,alias,process.platform==='win32'?'junction':'dir');
+  const run=()=>spawnSync(process.execPath,[join(alias,'07_integrity_verification','verify.mjs')],{encoding:'utf8'});
+  const ok=run();
+  assert.equal(ok.status,0);
+  assert.equal(JSON.parse(ok.stdout).files,get(d,MANIFEST).files.length);
+  writeFileSync(join(d,'README.md'),'changed');
+  assert.equal(run().status,1);
+});
+test('public offline tools match the two registered Git artifacts',()=>{
+  const tools=get(src,'07_integrity_verification/OFFLINE_TOOLS.json');
+  assert.deepEqual(tools.map(t=>t.path),['ops/evidence/verify_export.py','ops/evidence/test_verify_export.py']);
+  for(const t of tools){
+    const bytes=readFileSync(join(src,'..',t.path));
+    assert.equal(bytes.length,t.bytes);
+    assert.equal(digest(bytes),t.sha256);
+  }
 });
 test('rejects altered content',t=>{
   const d=fixture(t);const p=join(d,'README.md');let b=readFileSync(p);b[0]=64;writeFileSync(p,b);

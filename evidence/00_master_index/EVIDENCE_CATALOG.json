@@ -188,6 +188,62 @@
       "kind": "DERIVED",
       "path": "04_phase1a/EXPERIMENTAL_EXPORT_INTEGRITY_RECEIPT.md",
       "phase": "PHASE1A"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-028",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/STAGE_III_RECOVERY_SUMMARY.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-029",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/EXPERIMENTAL_EXPORT_VERIFICATION.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-030",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/SQLITE_INTEGRITY_METHODOLOGY.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-031",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/SCIENTIFIC_PROVENANCE_STATUS.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-032",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/REPRODUCIBILITY_GUIDE.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-033",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/PEER_REVIEW_EVIDENCE_MATRIX.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "A",
+      "id": "EV-034",
+      "kind": "DERIVED",
+      "path": "06_recovery/stage_iii/DATA_AVAILABILITY.md",
+      "phase": "STAGE_III"
+    },
+    {
+      "access_class": "B",
+      "id": "EV-035",
+      "kind": "DERIVED",
+      "path": "07_integrity_verification/OFFLINE_TOOLS.json",
+      "phase": "STAGE_III"
     }
   ],
   "schema": "agora-evidence-catalog-v1"

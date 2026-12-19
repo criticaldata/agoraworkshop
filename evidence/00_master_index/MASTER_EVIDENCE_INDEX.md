@@ -12,3 +12,7 @@
 | Recovery | [Stage I](../06_recovery/stage_i/README.md), [Stage II](../06_recovery/stage_ii/README.md), [Stage III](../06_recovery/stage_iii/README.md) | Physical preservation, technical reconciliation, pending restoration |
 
 [Catalogue](EVIDENCE_CATALOG.json) and [provenance](ARTIFACT_PROVENANCE.csv) classify admitted derivative records. [Traceability](EVIDENCE_TO_PROTOCOL_MAPPING.md) links requirements, code and observations. Existing experiment specs, acceptance instruments, and technical reports remain authoritative for their own purposes.
+
+## Stage III appendix — 2026-12-19 UTC
+
+[EV-028–034: recovery, export checks, SQLite, scientific limits, reproduction, claim mapping and availability](../06_recovery/stage_iii/README.md). [EV-035](../07_integrity_verification/OFFLINE_TOOLS.json) binds the two public scripts. EV-026 and EV-027 are unchanged.

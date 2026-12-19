@@ -163,7 +163,8 @@ export function verifyStaged(repo) {
   for(const p of staged)eq(sha(git(['show',':'+p])),sha(read(repo,p)),'Staged bytes differ: '+p);
   return {...result,stagedFiles:staged.length,stagedBytes:staged.reduce((n,p)=>n+read(repo,p).length,0)};
 }
-if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+// Node resolves the module URL through junctions, but argv can retain the alias.
+if(process.argv[1]&&realpathSync(process.argv[1])===realpathSync(fileURLToPath(import.meta.url))){
   try {console.log(JSON.stringify(process.argv[2]==='--staged'?verifyStaged(process.cwd()):verify(fileURLToPath(new URL('..',import.meta.url))),null,2));}
   catch(e){console.error(e.message);process.exitCode=1;}
 }

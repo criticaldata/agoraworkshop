@@ -56,3 +56,22 @@ Starting head: `9e049ed45ffeaa376f6cad51b2a97499d268d9ab`. This preserves both r
 | E8 | PASS | G01–G11 and receipt IDs unchanged; earlier validation observations retained verbatim. |
 
 The protected source archive and human annotations were not accessed. Evidence CI cannot authenticate original provider execution, scientific approval, the executed plan, or access authorization.
+
+## Stage III local follow-up — 2026-12-19 UTC
+
+Starting point: `99902ba`. This appendix preserves the historical reports above. [Reproduction commands](../06_recovery/stage_iii/REPRODUCIBILITY_GUIDE.md) distinguish public tests from private verification. The earlier evidence checks remain in place. Remote status belongs to each exact GitHub Actions run, not to this pre-push report.
+
+| Gate | Status | Evidence and limit |
+|---|---|---|
+| E1 | PASS | Private package checksum register and same-host replay independently rechecked; historical sources unmodified. |
+| E2 | PASS | Separate evidence namespace, external-input tooling and synthetic workflow. |
+| E3 | PASS | 35 registered derivatives reconciled locally; 20 Node tests, including the public script inventory and CLI entry via a directory alias. |
+| E4 | PASS | Technical and retained cohorts separate; scientific source verification blocked. |
+| E5 | PASS | Public derivative scope only; no restricted inputs in CI. |
+| E6 | FAIL | Native Windows regression 535/537: two existing CRLF traceability failures. Build and production audit passed locally. 26 synthetic Python tests do not replace application regression. |
+| E7 | PASS | No experimental engine, contract, dependency or annotation change in this follow-up. |
+| E8 | PASS | Earlier receipts and gap codes preserved; EV-028 through EV-035 add methods and scoped evidence. |
+
+The local full dependency audit also flagged a development-only Vite finding; this is separate from the zero findings returned by the production-only audit at inspection. No dependency or portability fix is included. E6 requires combined validation on the evidence branch itself.
+
+During this local review the original evidence CLI exited zero without output when invoked through a Windows directory junction. Its entry check now compares resolved filesystem targets. A child-process regression requires JSON on intact inputs and a nonzero exit on a modified fixture. This does not change the unrelated application traceability parser.

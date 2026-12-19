@@ -35,3 +35,10 @@ jobs:
         run: node evidence/07_integrity_verification/verify.mjs
       - name: Run independent evidence tests
         run: node --test evidence/07_integrity_verification/verify.test.mjs
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test export and snapshot checks on synthetic inputs only
+        run: python -B ops/evidence/test_verify_export.py
+      - name: State private verification boundary
+        run: echo "Restricted archive checks NOT RUN in CI. No protected inputs required."

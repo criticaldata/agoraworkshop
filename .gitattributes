@@ -1,0 +1,3 @@
+# Preserve the canonical checkout bytes of the repository-admitted evidence.
+/evidence/** text eol=lf
+/ops/evidence/*.py text eol=lf

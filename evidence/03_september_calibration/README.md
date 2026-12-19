@@ -1,0 +1,5 @@
+# September calibration: separate historical cohort
+
+The stored canonical bundle contains 20 runs and 500 unique attempt records: 400 NVIDIA vLLM Qwen3-32B and 100 scripted moderator. Original outcomes were 492 success and eight explicit abstentions. The summary's historical field reported 500 successes; it remains unchanged and is not used as the strict success numerator. All 16 recorded artifact hashes, 20 configuration hashes, and the calibration plan/input receipts matched. The archived runtime commit is `06ae062b9facd4ebbbed7d912082a85e1ae3b5b5`. Independent reference checks resolved 4,916 context IDs and found zero unauthorized under the recorded recipient rules.
+
+Usage has its own denominator: 700 unique IDs; 400 match Qwen invocation records, 300 do not match the exported attempt set. No costs, tokens or outcomes were imputed to the unmatched records. There were zero run-ID and invocation-ID overlaps with Stage I. Combined historical technical inventory: 55 runs and 1,332 invocations, not the retained pilot. See [machine-readable counts](historical_counts.json).

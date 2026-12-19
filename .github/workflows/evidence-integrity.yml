@@ -1,0 +1,44 @@
+name: AGORA Evidence Integrity
+
+# Deliberately no path filters: evidence must not be skipped on large diffs.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: ${{ matrix.check }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            check: AGORA Evidence Integrity
+          - os: windows-latest
+            check: AGORA Evidence Integrity (Windows)
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Verify repository-admitted evidence
+        run: node evidence/07_integrity_verification/verify.mjs
+      - name: Run independent evidence tests
+        run: node --test evidence/07_integrity_verification/verify.test.mjs
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test export and snapshot checks on synthetic inputs only
+        run: python -B ops/evidence/test_verify_export.py
+      - name: State private verification boundary
+        run: echo "Restricted archive checks NOT RUN in CI. No protected inputs required."

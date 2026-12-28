@@ -1,0 +1,13 @@
+v2_id,v1_id,scientific_content,status,evidence_class
+P1-F01,P1-F01,Measurement architecture,COMPLETE_DESIGN_DERIVED,DESIGN_DERIVED
+P1-F02,P1-F03,Factorial design and planned exposure,COMPLETE_DESIGN_DERIVED,DESIGN_DERIVED
+P1-F03,P1-F02,Historical MVP validation,PARTIAL,REPORTED_AGGREGATE
+P1-F04,new,Attempt amplification and recovery in two local mocks,COMPLETE_SYNTHETIC,RECOMPUTED_FROM_PRIMARY_DATA
+P1-F05,P1-F04,Phase 1A reconstruction and baseline gate,COMPLETE_SYNTHETIC,SYNTHETIC_VALIDATION
+P1-F06,P1-F05,Observed operational comparison,DATA_REQUIRED,NOT_ASSESSABLE
+P1-F07,P1-F06,Output ceiling for original and supplemental chains,PARTIAL,REPORTED_AGGREGATE
+P2-F01,P2-F01,Concept and mechanism relations,COMPLETE_EXPLORATORY,EXPLORATORY_AI_ASSISTED
+P2-F02,P2-F03,Thematic evidence across all twelve synopses,COMPLETE_EXPLORATORY,EXPLORATORY_AI_ASSISTED
+P2-F03,P2-F04,Synopsis-level proposal contrasts,PARTIAL,EXPLORATORY_AI_ASSISTED
+P2-F04,P2-F02,Reported D1 sequence and separate C1 moments,PARTIAL,EXPLORATORY_AI_ASSISTED
+P2-F05,P2-F05,Observed model discourse profiles,DATA_REQUIRED,NOT_ASSESSABLE

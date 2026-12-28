@@ -1,0 +1,10 @@
+classification,meaning
+PRIMARY_EMPIRICAL,Original observed record of the study under analysis
+RECOMPUTED_FROM_PRIMARY_DATA,Derived directly from authorized original structured records; distinguish Phase 0 mock from pilot
+REPORTED_AGGREGATE,Reported count or summary not recomputed from its original records
+DESIGN_DERIVED,Schedule or property derived from the design or source definitions
+SYNTHETIC_VALIDATION,Executed tests or fixtures verifying an implementation boundary
+EXPLORATORY_AI_ASSISTED,Interpretive or computational suggestion without independent human verification
+HUMAN_VALIDATED,Requires authorized independent human judgment provenance; not claimed here
+PROSPECTIVE_SIMULATION,Model-based future-design assessment; not an observation
+NOT_ASSESSABLE,Required source or label missing; not numeric zero

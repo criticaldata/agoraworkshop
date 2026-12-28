@@ -1,0 +1,76 @@
+{
+  "six_runs": [
+    {
+      "configuration": "agora_phase0_smoke",
+      "run_alias": "04bf10f7",
+      "public": 19,
+      "private": 5,
+      "failed": 1,
+      "seconds": 0.2,
+      "evidence_class": "REPORTED_AGGREGATE"
+    },
+    {
+      "configuration": "agora_phase0_smoke",
+      "run_alias": "4251186d",
+      "public": 19,
+      "private": 5,
+      "failed": 1,
+      "seconds": 0.1,
+      "evidence_class": "REPORTED_AGGREGATE"
+    },
+    {
+      "configuration": "agora_phase0_v1",
+      "run_alias": "8730bd20",
+      "public": 26,
+      "private": 5,
+      "failed": 0,
+      "seconds": 61.8,
+      "evidence_class": "REPORTED_AGGREGATE"
+    },
+    {
+      "configuration": "agora_phase0_v1",
+      "run_alias": "9164f088",
+      "public": 26,
+      "private": 5,
+      "failed": 0,
+      "seconds": 62.0,
+      "evidence_class": "REPORTED_AGGREGATE"
+    },
+    {
+      "configuration": "agora_phase0_v1_faultdemo",
+      "run_alias": "081ed32d",
+      "public": 19,
+      "private": 5,
+      "failed": 1,
+      "seconds": 51.9,
+      "evidence_class": "REPORTED_AGGREGATE"
+    },
+    {
+      "configuration": "agora_phase0_v1_faultdemo",
+      "run_alias": "c01e6309",
+      "public": 19,
+      "private": 5,
+      "failed": 1,
+      "seconds": 46.9,
+      "evidence_class": "REPORTED_AGGREGATE"
+    }
+  ],
+  "named_baseline": {
+    "alias": "9164f088",
+    "context_refs": 437,
+    "unauthorized": 0,
+    "invocations": 31,
+    "events": 339,
+    "deliveries": 138,
+    "artifacts": 32
+  },
+  "named_fault": {
+    "alias": "c01e6309",
+    "infra_failures": 6,
+    "retries": 5,
+    "recovered": 3,
+    "exhausted": 1
+  },
+  "caveat": "Run-level summary from closure report Table 6 and sections 2, 8-9; reported, not re-derived.",
+  "evidence_class": "REPORTED_AGGREGATE"
+}

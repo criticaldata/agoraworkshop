@@ -1,0 +1,3 @@
+# Regression and production audit
+
+Fresh on the worktree base: `npm ci` succeeded; `npm test -- --reporter=json` ran 537 assertions, 535 passed, and the two existing CRLF-sensitive assertions in `tests/specTraceability.test.ts` failed (exit 1). `npm run build` passed (exit 0). `npm audit --omit=dev --audit-level=high --json` reported two existing high findings (exit 1: body-parser GHSA-27r3-jxmh-p828; zod GHSA-mrhx-c7xc-m3w5). No tests were suppressed and no engine or dependency changes were mixed into this delivery. The integrated WP06 figures reuse separately pinned prior results, not a fresh full retest of that branch.

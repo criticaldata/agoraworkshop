@@ -1,0 +1,19 @@
+test_balanced_public_exposure (test_figure_inputs.FigureInputTests.test_balanced_public_exposure) ... ok
+test_boundary (test_figure_inputs.FigureInputTests.test_boundary) ... ok
+test_phase0_separation (test_figure_inputs.FigureInputTests.test_phase0_separation) ... ok
+test_report_writers (test_figure_inputs.FigureInputTests.test_report_writers) ... ok
+test_schedule (test_figure_inputs.FigureInputTests.test_schedule) ... ok
+test_attempts_outcomes_missingness_recovery_and_partial_resources (test_operational.OperationalTests.test_attempts_outcomes_missingness_recovery_and_partial_resources) ... ok
+test_cli_uses_strict_json_and_never_emits_rejected_input (test_operational.OperationalTests.test_cli_uses_strict_json_and_never_emits_rejected_input) ... ok
+test_refuses_unverified_incoherent_and_invalid_invocation_exports (test_operational.OperationalTests.test_refuses_unverified_incoherent_and_invalid_invocation_exports) ... ok
+test_round_resources_and_report_lineage_are_separate (test_operational.OperationalTests.test_round_resources_and_report_lineage_are_separate) ... ok
+test_schedule_balance_without_inventing_observations (test_operational.OperationalTests.test_schedule_balance_without_inventing_observations) ... ok
+test_multilabel_counts_contributions_and_observes_evidence_limits (test_qualitative.QualitativeTests.test_multilabel_counts_contributions_and_observes_evidence_limits) ... ok
+test_refuses_incoherent_review_and_span_schema (test_qualitative.QualitativeTests.test_refuses_incoherent_review_and_span_schema) ... ok
+test_unknown_and_unassessable_are_not_observed_zeroes (test_qualitative.QualitativeTests.test_unknown_and_unassessable_are_not_observed_zeroes) ... ok
+test_utf16_handles_astral_combining_crlf_and_rejects_split_pairs (test_qualitative.QualitativeTests.test_utf16_handles_astral_combining_crlf_and_rejects_split_pairs) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.201s
+
+OK

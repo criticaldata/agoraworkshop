@@ -1,0 +1,10 @@
+source_id,source,location_or_reference,evidence_class,scope
+S01,AGORA Phase 0 Technical Closure Report,19 September 2026; six-run table and sections 2/8/9,REPORTED_AGGREGATE,Six named run metrics and distinct baseline/fault summaries
+S02,Local Phase 0 mock export,phase0_validation,RECOMPUTED_FROM_PRIMARY_DATA,25-opportunity clean mock only
+S03,Local Phase 0 injected-fault export,phase0_validation/fault_run,RECOMPUTED_FROM_PRIMARY_DATA,25-opportunity fault mock only
+S04,Previous evidence package,December 13; offline engineering results and Vitest JSON,SYNTHETIC_VALIDATION,Prior 12-fixture checks and t0 comparisons
+S05,Integrated implementation,https://github.com/criticaldata/agoraworkshop/tree/2ad3d49398b54c82d8b2009f4b8c2641e1e5aac6,DESIGN_DERIVED,Implementation pin not executed pilot
+S06,Scientific figure campaign brief,Sections 6 and 7,DESIGN_DERIVED,Requested factorial roster and illustrative rotation
+S07,Scientific figure campaign brief,Section 9 P1-F06,REPORTED_AGGREGATE,Restricted local ceiling margins only
+S08,Scientific figure campaign brief,Sections 8.2 and 10,EXPLORATORY_AI_ASSISTED,Restricted local reading of selected synopses
+S09,Actual pilot and supplement,Unavailable,NOT_ASSESSABLE,No authenticated retained corpus or executed binding found

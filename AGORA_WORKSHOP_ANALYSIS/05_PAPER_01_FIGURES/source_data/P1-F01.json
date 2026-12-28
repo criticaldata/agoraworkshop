@@ -1,0 +1,10 @@
+{
+  "evidence_class": "DESIGN_DERIVED",
+  "source_paths": [
+    "src/phase1a/index.ts",
+    "src/phase1a/wp03/workflow.ts",
+    "src/phase1a/contextLockedReplay.ts",
+    "src/phase1a/wp06/annotations.ts"
+  ],
+  "implementation_commit": "2ad3d49398b54c82d8b2009f4b8c2641e1e5aac6"
+}

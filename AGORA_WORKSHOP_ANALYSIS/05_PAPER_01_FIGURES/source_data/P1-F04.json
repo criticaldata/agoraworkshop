@@ -1,0 +1,37 @@
+{
+  "cross_version": {
+    "master": {
+      "passed": 535,
+      "total": 537,
+      "invalid_count": 16,
+      "blocked_before_public": 0,
+      "no_public_or_disclosure": 0,
+      "invalid_never_committed": 0,
+      "null_fabricated": 4
+    },
+    "integrated_wp06": {
+      "passed": 768,
+      "total": 769,
+      "invalid_count": 16,
+      "blocked_before_public": 16,
+      "no_public_or_disclosure": 16,
+      "invalid_never_committed": 16,
+      "null_fabricated": 0
+    }
+  },
+  "engineering": {
+    "workshops": 12,
+    "context_checks": 330,
+    "tamper_rejections": 12,
+    "cli_preview_parity_checks": 12,
+    "calls": 330
+  },
+  "linux_python": {
+    "passed": 11,
+    "total": 11
+  },
+  "integrated_source": "2ad3d49398b54c82d8b2009f4b8c2641e1e5aac6",
+  "master_source": "7b6a4dc73dc2cf386a72c933aff09ae1794ca417",
+  "evidence_class": "SYNTHETIC_VALIDATION",
+  "provenance": "Previous offline evidence package: full Vitest JSON, WSL unittest log, 12 synthetic engineering runs and paired synthetic t0 probes."
+}

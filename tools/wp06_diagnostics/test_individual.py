@@ -21,6 +21,7 @@ def row(reader, label, construct=D, w=W, u=U, **kwargs):
 def run(rows=(), units=((W, U),), workshops=(W,), construct=D, submissions=None, **kw):
     if submissions is None:
         submissions = list(product(workshops, (A, B)))
+    kw.setdefault("no_report", ())
     return reconcile(workshops, units, (A, B), submissions, rows, construct,
                      complete=True, draws=40, **kw)
 
@@ -176,7 +177,7 @@ class IndividualTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 run(rows, construct=P)
         with self.assertRaises(ValueError):
-            reconcile([W], [], [A, B], [], [], P, complete=False)
+            reconcile([W], [], [A, B], [], [], P, complete=False, no_report=())
 
     def test_23_no_report_vs_no_return(self):
         self.assertEqual(run(no_report=[W])['analysis']['applicable'], 1)
@@ -196,7 +197,7 @@ class IndividualTest(unittest.TestCase):
             ([W], [('bad', U)], [A, B], []), ([W], [(W, ' ')], [A, B], []),
         ]:
             with self.assertRaises(ValueError):
-                reconcile(workshops, units, readers, returns, [], D, complete=True)
+                reconcile(workshops, units, readers, returns, [], D, complete=True, no_report=())
 
     def test_26_cluster_intervals_against_fraction_oracle(self):
         # Unequal cluster sizes. Keep every item when a cluster is drawn twice.

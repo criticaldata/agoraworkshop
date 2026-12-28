@@ -63,7 +63,7 @@ def _cell(rating, parent, conditional, no_report, submitted):
 
 
 def reconcile(workshops, inventory, readers, submissions, ratings, construct, *,
-              complete, no_report=(), draws=5000):
+              complete, no_report, draws=5000):
     """One declared inventory, ordered pair and construct. Other constructs stay separate.
 
     Input is a synthetic projection AFTER evidence validation, never a substitute for it.
@@ -76,6 +76,8 @@ def reconcile(workshops, inventory, readers, submissions, ratings, construct, *,
         raise ValueError('Require two distinct ordered readers')
     sites = _unique(_id(w) for w in workshops)
     units = _unique((_id(w), _id(u)) for w, u in inventory)
+    if no_report is None or isinstance(no_report, (str, bytes)):
+        raise ValueError("Explicit no-report collection required")
     absent = _unique(_id(w) for w in no_report)
     planned = {(w, r) for w in sites for r in readers}
     supplied = _unique((_id(w), _id(r)) for w, r in submissions)
@@ -89,13 +91,15 @@ def reconcile(workshops, inventory, readers, submissions, ratings, construct, *,
             raise ValueError('Keep adjudication separate')
         if (row.workshop, row.unit) not in units or (row.workshop, row.reader) not in supplied:
             raise ValueError('Undeclared unit or absent submission')
-        if key in index or _id(row.annotation_id) in identifiers:
+        # workshop is the original run_id, not a display alias.
+        identity = (row.workshop, _id(row.annotation_id))
+        if key in index or identity in identifiers:
             raise ValueError('Duplicate cell or conflicting annotation identifier')
         if row.construct not in LABELS or row.label not in (*LABELS[row.construct], NA):
             raise ValueError('Invalid construct or label')
         if type(row.evidence_count) is not int or row.evidence_count < 0:
             raise ValueError('Invalid span count')
-        identifiers.add(row.annotation_id)
+        identifiers.add(identity)
         index[key] = row
 
     ledger, inputs = [], []
@@ -122,7 +126,7 @@ def reconcile(workshops, inventory, readers, submissions, ratings, construct, *,
                            if s in reasons), 'paired')
         paired = status == 'paired'
         coverage[w]['pairs'] += int(paired)
-        ledger.append(dict(workshop=w, unit=u, construct=construct, readers=cells,
+        ledger.append(dict(run_id=w, workshop=w, unit=u, construct=construct, readers=cells,
                            pairwise_assessable=paired, status=status, reasons=reasons,
                            report_planned=w not in absent))
         inputs.append((w, u, *((c['state'], c['label']) for c in cells)))

@@ -94,7 +94,7 @@ def check(record, construct):
                for r in data['ratings']]
     # Both returns are declared by this synthetic test, not inferred from a missing cell.
     d = reconcile([w], units, readers, [(w, r) for r in readers], ratings, construct,
-                  complete=data['inventory_status'] == 'DECLARED_COMPLETE')
+                  no_report=(), complete=data['inventory_status'] == 'DECLARED_COMPLETE')
     a, b = record['stats'][construct], record['audit'][construct]
     counts = sum(d['reader_states'].values(), Counter())
     assert d['original_units'] == a['planned_items'] == len(units)

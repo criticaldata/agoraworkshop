@@ -1,0 +1,29 @@
+name: WP06 synthetic diagnostics
+
+on:
+  pull_request:
+    paths:
+      - 'tools/wp06_diagnostics/**'
+      - '.github/workflows/wp06-synthetic.yml'
+  push:
+    paths:
+      - 'tools/wp06_diagnostics/**'
+      - '.github/workflows/wp06-synthetic.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Run synthetic WP06 regression tests
+        run: |
+          python3 --version
+          test -f tools/wp06_diagnostics/test_missingness_masks.py
+          python3 -IB -m unittest discover -s tools/wp06_diagnostics -p 'test_*.py' -v
